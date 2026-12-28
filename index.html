@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,79 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title">no focus</h1>
+      <p class="header__description title-decor"><span>Что делать, когда не можешь делать ничего</span><span>Или почему нам так сложно сконцентрироваться, особенно когда очень надо</span></p>
     </header>
+    <main class="content">
+      <section class="content-section content-section--reasons">
+        <h2 class="section-title">Почему сосредоточиться так сложно</h2>
+        <div class="article-list">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Когда нужно выполнить сразу несколько важных дел, внимание постоянно переключается. Кажется, что мы успеваем больше, но мозгу приходится каждый раз заново вспоминать, чем именно он занимался. Из-за этого даже простые задачи могут отнимать гораздо больше времени и сил. Исследователи <a class="text-link" href="https://www.apa.org/topics/research/multitasking" target="_blank" rel="noopener noreferrer">объясняют</a>, что переключение между делами требует дополнительных умственных усилий. Чем сложнее задача, тем заметнее становится эта потеря времени.</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Дофамин</h3>
+            <p>Наш мозг охотно реагирует на новизну и возможность получить награду. Сообщение, новое видео или уведомление обещают быстрое удовольствие, тогда как результат сложной работы обычно приходится ждать. Поэтому так легко отвлечься на телефон, даже если мы заранее решили не трогать его. Внимание тянется к тому, что кажется интересным прямо сейчас, и возвращение к первоначальной задаче требует усилий.</p>
+          </article>
+        </div>
+      </section>
+      <section class="content-section content-section--obstacles">
+        <h2 class="section-title">Что снижает концентрацию внимания?</h2>
+        <div class="article-list">
+          <article class="card">
+            <h3 class="title-decor">Многозадачность</h3>
+            <p>Одновременно читать текст, отвечать на сообщения и слушать разговор непросто. Мы вынуждены переключать внимание, а не выполнять все эти действия с одинаковой эффективностью. Чем больше незавершённых дел, тем труднее удержать в голове нужную информацию и сосредоточиться на текущей работе.</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Еда</h3>
+            <p>На самочувствие и способность работать влияет и питание. Когда мы голодны, мысли легко отвлекаются на еду, а после слишком плотного обеда иногда хочется спать. Регулярные приёмы пищи, разнообразный рацион и достаточное количество воды помогают поддерживать силы в течение дня.</p>
+          </article>
+          <article class="card">
+            <h3 class="title-decor">Гаджеты</h3>
+            <p>Телефон позволяет за несколько секунд найти новую информацию или связаться с друзьями. Но постоянные уведомления и привычка проверять экран мешают долго заниматься одним делом. Даже короткий перерыв на сообщения может нарушить ход мыслей. Иногда лучше убрать устройство из поля зрения и отключить лишние уведомления.</p>
+          </article>
+        </div>
+      </section>
+      <section class="content-section content-section--advice">
+        <h2 class="section-title">Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)</h2>
+        <div class="article-list">
+          <h3 class="title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Представьте небо и облака</h4>
+            <p>Если мыслей слишком много, попробуйте ненадолго остановиться. Представьте спокойное небо, по которому проплывают облака. Замечайте возникающие мысли, но не стремитесь немедленно решить каждую проблему. Такой небольшой перерыв помогает вернуться к работе и снова обратить внимание на то, что происходит сейчас. Не обязательно добиваться полной тишины в голове: достаточно не следовать за каждой отвлекающей мыслью.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Включите музыку</h4>
+            <p>Музыка без слов может помочь отгородиться от окружающих звуков. Попробуйте спокойную мелодию или привычный фоновый шум. Выбирайте то, что не заставляет вас прислушиваться к каждому слову и не отвлекает от задачи. Если музыка мешает, лучше поработать в тишине.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Прогуляйтесь</h4>
+            <p>Необязательно весь день проводить за рабочим столом. Небольшая прогулка позволяет сменить обстановку, размяться и отдохнуть от экрана. После перерыва проще снова приступить к делу. Пользу физической активности для здоровья и самочувствия описывает <a class="text-link" href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">ВОЗ</a>. Даже короткие прогулки могут стать полезной привычкой.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Хорошо ешьте</h4>
+            <p>Старайтесь не пропускать приёмы пищи и выбирайте разнообразные продукты. Держите рядом воду, а для перерыва подготовьте удобный перекус. Так не придётся постоянно отвлекаться на поиски еды, а работать будет комфортнее.</p>
+          </article>
+          <article class="card">
+            <h4 class="title-decor card__subtitle">Читайте</h4>
+            <p>Чтение длинного текста требует удерживать внимание на одной мысли. Начните с небольших отрывков книги и постепенно увеличивайте время чтения. Отложите телефон и не спешите проверять уведомления. Если внимание рассеялось, вернитесь к предыдущему абзацу и продолжайте. Главное не скорость, а возможность спокойно следить за содержанием.</p>
+          </article>
+        </div>
+      </section>
+      <section class="gallery">
+        <h2 class="title-decor">А можно в картинках?</h2>
+        <div class="gallery__grid">
+          <img class="gallery__image gallery__image--sunset" src="./images/sunset.png" width="1000" height="400" alt="Закат над горами и морем" loading="lazy" />
+          <img class="gallery__image gallery__image--ice-cream" src="./images/ice-cream.png" width="600" height="600" alt="Мороженое с милыми персонажами и фруктами" loading="lazy" />
+          <img class="gallery__image gallery__image--tape" src="./images/tape.png" width="900" height="600" alt="Аудиокассета в сиреневых тонах" loading="lazy" />
+          <img class="gallery__image gallery__image--books" src="./images/books.png" width="600" height="600" alt="Стопка разноцветных книг" loading="lazy" />
+          <img class="gallery__image gallery__image--street" src="./images/street.png" width="900" height="600" alt="Городская улица в розовых и фиолетовых тонах" loading="lazy" />
+        </div>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <p class="page-title footer__title">focus</p>
+    </footer>
   </body>
 </html>
